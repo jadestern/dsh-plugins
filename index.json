@@ -12,6 +12,12 @@
           "en": "Productivity",
           "ko": "생산성"
         }
+      },
+      "themes": {
+        "title": {
+          "en": "Themes",
+          "ko": "테마"
+        }
       }
     }
   },
@@ -51,6 +57,110 @@
         ]
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNiAzNiIgd2lkdGg9IjM2IiBoZWlnaHQ9IjM2Ij48cGF0aCBmaWxsPSIjNjg2YmMyIiBkPSJNNCAxMHEwLTMgMy0zaDdsNCA0aDExcTMgMCAzIDN2MTJxMCAzLTMgM0g3cS0zIDAtMy0zWiIvPjxwYXRoIGQ9Ik0xMyAyNGwxMC05bS04IDBoOHY4IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L3N2Zz4="
+    },
+    {
+      "name": "dsh-command-palette",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797316088,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/jadestern/dsh-command-palette.git",
+            "commit": "a6c5070c3988d8c7de178ef494283f3a89b448e0"
+          }
+        }
+      ],
+      "title": "Command Palette",
+      "description": {
+        "en": "Ctrl+K quick-switch palette for the DSH Web GUI: sessions by completion order, pages, and actions.",
+        "ko": "Ctrl+K로 세션, 설정 페이지, 빠른 액션을 즉시 전환하는 커맨드 팔레트입니다."
+      },
+      "author": "jadestern",
+      "homepage": "https://github.com/jadestern/dsh-command-palette",
+      "repository": {
+        "url": "https://github.com/jadestern/dsh-command-palette"
+      },
+      "metadata": {
+        "category": "productivity",
+        "keywords": [
+          "palette",
+          "shortcut",
+          "sessions",
+          "navigation"
+        ]
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNiAzNiIgd2lkdGg9IjM2IiBoZWlnaHQ9IjM2Ij4KICA8cmVjdCB4PSI0IiB5PSI2IiB3aWR0aD0iMjgiIGhlaWdodD0iMjQiIHJ4PSI1IiBmaWxsPSIjNjg2YmMyIi8+CiAgPHBhdGggZD0iTTExIDE0bDQgNC00IDRNMTggMjJoNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+Cjwvc3ZnPg=="
+    },
+    {
+      "name": "dsh-turn-bookmarks",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797316120,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/jadestern/dsh-turn-bookmarks.git",
+            "commit": "afcc4df848c23dc3e6e23c9ace011e394a05696e"
+          }
+        }
+      ],
+      "title": "Turn bookmarks",
+      "description": {
+        "en": "Bookmark a question-and-answer turn from the copy and feedback button row below its reply. Open Bookmarks beside the composer to jump back or remove a bookmark. Bookmarks are stored per conversation on this DSH host.",
+        "ko": "답변 아래 복사·피드백 버튼 줄의 북마크 아이콘으로 질문·답변 한 턴을 저장하세요. 입력창 옆 북마크 목록에서 해당 턴으로 돌아가거나 해제할 수 있습니다. 북마크는 이 DSH 호스트에 대화별로 저장됩니다.",
+        "zh": "用回复下方的复制、反馈按钮行中的书签图标收藏一轮问答。从输入框旁的书签列表跳转回对应轮次或取消收藏。书签按会话保存在此 DSH 主机上。"
+      },
+      "author": "jadestern",
+      "homepage": "https://github.com/jadestern/dsh-turn-bookmarks",
+      "repository": {
+        "url": "https://github.com/jadestern/dsh-turn-bookmarks"
+      },
+      "metadata": {
+        "category": "productivity",
+        "keywords": [
+          "bookmarks",
+          "turns",
+          "conversation",
+          "navigation"
+        ]
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8cGF0aCBmaWxsPSIjNjY2YmMwIiBkPSJNMTAgNy43NWgxNmExLjUgMS41IDAgMCAxIDEuNSAxLjVWMjdhMSAxIDAgMCAxLTEuNTYuODNMMTggMjIuNDZsLTcuOTQgNS4zN0ExIDEgMCAwIDEgOC41IDI3VjkuMjVBMS41IDEuNSAwIDAgMSAxMCA3Ljc1WiIvPgogIDxwYXRoIGQ9Ik0xMy41IDEyLjVoOW0tOSA0aDYuNSIgc3Ryb2tlPSIjZTBlM2ZmIiBzdHJva2Utd2lkdGg9IjEuNjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8L3N2Zz4="
+    },
+    {
+      "name": "dsh-theme-rose-pine-moon",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797316147,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/jadestern/dsh-theme-rose-pine-moon.git",
+            "commit": "8eaf72e04a02500a510add327474210a87d9a17b"
+          }
+        }
+      ],
+      "title": "Rosé Pine Moon Theme",
+      "description": {
+        "en": "Rosé Pine Moon palette for the DeepSeek Harness Web GUI.",
+        "ko": "DeepSeek Harness Web GUI용 Rosé Pine Moon 컬러 팔레트 테마입니다."
+      },
+      "author": "jadestern",
+      "homepage": "https://github.com/jadestern/dsh-theme-rose-pine-moon",
+      "repository": {
+        "url": "https://github.com/jadestern/dsh-theme-rose-pine-moon"
+      },
+      "metadata": {
+        "category": "themes",
+        "keywords": [
+          "theme",
+          "rose-pine",
+          "moon",
+          "dark",
+          "palette"
+        ]
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNiAzNiIgd2lkdGg9IjM2IiBoZWlnaHQ9IjM2Ij4KICA8cmVjdCB4PSI0IiB5PSI0IiB3aWR0aD0iMjgiIGhlaWdodD0iMjgiIHJ4PSI4IiBmaWxsPSIjMjMyMTM2Ii8+CiAgPGNpcmNsZSBjeD0iMTQiIGN5PSIxNSIgcj0iNCIgZmlsbD0iI2ViNmY5MiIvPgogIDxjaXJjbGUgY3g9IjIyIiBjeT0iMTUiIHI9IjQiIGZpbGw9IiNjNGE3ZTciLz4KICA8Y2lyY2xlIGN4PSIxOCIgY3k9IjIyIiByPSI0IiBmaWxsPSIjOWNjZmQ4Ii8+Cjwvc3ZnPg=="
     }
   ]
 }

@@ -17,6 +17,9 @@ Adding the index does not install any plugins.
 ## Plugins
 
 - [Workspace Jump](https://github.com/jadestern/dsh-workspace-jump) — search recent DSH folders with optional zoxide integration.
+- [Command Palette](https://github.com/jadestern/dsh-command-palette) — Ctrl+K quick-switch palette for sessions, pages, and actions.
+- [Turn Bookmarks](https://github.com/jadestern/dsh-turn-bookmarks) — save and revisit individual turns in a conversation.
+- [Rosé Pine Moon Theme](https://github.com/jadestern/dsh-theme-rose-pine-moon) — Rosé Pine Moon color palette for the DSH Web GUI.
 
 Review each plugin before installation. Git versions are pinned to full commits. The index URL tracks main so readers can discover newer versions.
 

@@ -17,6 +17,9 @@ https://raw.githubusercontent.com/jadestern/dsh-plugins/main/index.json
 ## 플러그인
 
 - [Workspace Jump](https://github.com/jadestern/dsh-workspace-jump) — 최근 DSH 작업 폴더를 검색합니다. zoxide가 있으면 방문 기록도 활용합니다.
+- [Command Palette](https://github.com/jadestern/dsh-command-palette) — Ctrl+K로 세션, 설정 페이지, 빠른 액션을 즉시 전환합니다.
+- [Turn Bookmarks](https://github.com/jadestern/dsh-turn-bookmarks) — 대화의 특정 턴을 북마크하고 다시 찾아갑니다.
+- [Rosé Pine Moon 테마](https://github.com/jadestern/dsh-theme-rose-pine-moon) — DSH Web GUI용 Rosé Pine Moon 컬러 팔레트입니다.
 
 설치 전에 각 플러그인의 코드를 확인하세요. 각 버전의 설치 대상은 전체 Git 커밋 해시로 고정합니다. 인덱스 주소는 `main` 브랜치를 가리키므로 같은 주소에서 새 버전을 확인할 수 있습니다.
 

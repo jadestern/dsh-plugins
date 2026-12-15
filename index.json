@@ -1,0 +1,56 @@
+{
+  "format": 1,
+  "title": "Jadestern’s DSH Plugins",
+  "description": {
+    "en": "Community plugins for DeepSeek Harness by jadestern.",
+    "ko": "jadestern이 만든 DeepSeek Harness 커뮤니티 플러그인입니다."
+  },
+  "metadata": {
+    "categories": {
+      "productivity": {
+        "title": {
+          "en": "Productivity",
+          "ko": "생산성"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-workspace-jump",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "publishTimestamp": 1797307532,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/jadestern/dsh-workspace-jump.git",
+            "commit": "7b6cc019bc3145050c8c5a089fb229ee9d3e2ddb"
+          }
+        }
+      ],
+      "title": "Workspace Jump",
+      "description": {
+        "en": "Search recent DSH session folders. Uses zoxide history when available.",
+        "ko": "DSH 세션의 최근 폴더를 검색합니다. zoxide 기록이 있으면 우선 사용합니다.",
+        "zh": "搜索最近的 DSH 会话目录。优先使用可用的 zoxide 历史记录。"
+      },
+      "author": "jadestern",
+      "homepage": "https://github.com/jadestern/dsh-workspace-jump",
+      "repository": {
+        "url": "https://github.com/jadestern/dsh-workspace-jump"
+      },
+      "metadata": {
+        "category": "productivity",
+        "keywords": [
+          "workspace",
+          "zoxide",
+          "folders",
+          "search",
+          "작업공간"
+        ]
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNiAzNiIgd2lkdGg9IjM2IiBoZWlnaHQ9IjM2Ij48cGF0aCBmaWxsPSIjNjg2YmMyIiBkPSJNNCAxMHEwLTMgMy0zaDdsNCA0aDExcTMgMCAzIDN2MTJxMCAzLTMgM0g3cS0zIDAtMy0zWiIvPjxwYXRoIGQ9Ik0xMyAyNGwxMC05bS04IDBoOHY4IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L3N2Zz4="
+    }
+  ]
+}

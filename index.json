@@ -188,6 +188,41 @@
         ]
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNiAzNiIgd2lkdGg9IjM2IiBoZWlnaHQ9IjM2Ij4KICA8cmVjdCB4PSI0IiB5PSI0IiB3aWR0aD0iMjgiIGhlaWdodD0iMjgiIHJ4PSI4IiBmaWxsPSIjMjMyMTM2Ii8+CiAgPGNpcmNsZSBjeD0iMTQiIGN5PSIxNSIgcj0iNCIgZmlsbD0iI2ViNmY5MiIvPgogIDxjaXJjbGUgY3g9IjIyIiBjeT0iMTUiIHI9IjQiIGZpbGw9IiNjNGE3ZTciLz4KICA8Y2lyY2xlIGN4PSIxOCIgY3k9IjIyIiByPSI0IiBmaWxsPSIjOWNjZmQ4Ii8+Cjwvc3ZnPg=="
+    },
+    {
+      "name": "dsh-web-restart",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797318780,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/jadestern/dsh-web-restart.git",
+            "commit": "440c82f22fd0b9c097c05ba36add09511436e321"
+          }
+        }
+      ],
+      "title": "Web restart",
+      "description": {
+        "en": "Puts a restart button at the right of the conversation header, after the usage meters and before More. Click it to restart the DSH web service after 5 seconds; click again to cancel. The wait runs in a separate systemd user unit, so it still fires if this process stops. It restarts dsh-web only, not the machine. The agent cannot press it. Change delaySeconds (1–300) or command in the plugin config. Requires systemd --user.",
+        "ko": "대화 헤더 오른쪽, 사용량 표시 다음·더보기 앞에 재시작 버튼을 둡니다. 누르면 5초 뒤 DSH 웹 서비스가 재시작되고, 다시 누르면 취소됩니다. 대기는 별도 systemd 사용자 유닛에서 돌아가서 이 프로세스가 멈춰도 예약이 유지됩니다. 컴퓨터가 아니라 dsh-web만 재시작하며, 에이전트는 이 버튼을 누를 수 없습니다. 플러그인 설정의 delaySeconds(1–300)와 command로 바꿀 수 있습니다. systemd --user가 필요합니다.",
+        "zh": "在对话标题栏右侧、用量显示之后、更多菜单之前放一个重启按钮。点击后 5 秒重启 DSH 网页服务，再点一次取消。等待在独立的 systemd 用户单元里进行，本进程退出后仍会执行。只重启 dsh-web，不会重启整台机器。代理无法按下此按钮。可在插件配置里修改 delaySeconds（1–300）和 command。需要 systemd --user。"
+      },
+      "author": "jadestern",
+      "homepage": "https://github.com/jadestern/dsh-web-restart",
+      "repository": {
+        "url": "https://github.com/jadestern/dsh-web-restart"
+      },
+      "metadata": {
+        "category": "productivity",
+        "keywords": [
+          "restart",
+          "web",
+          "header",
+          "systemd"
+        ]
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8cGF0aCBkPSJNMjMuOCAxMy40YTYuNiA2LjYgMCAxIDAgMS4xIDYuMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNjg2YmMyIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPHBhdGggZD0iTTIzLjYgOS4ydjQuNmgtNC42IiBmaWxsPSJub25lIiBzdHJva2U9IiM2ODZiYzIiIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPC9zdmc+"
     }
   ]
 }

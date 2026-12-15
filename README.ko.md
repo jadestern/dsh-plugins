@@ -20,6 +20,7 @@ https://raw.githubusercontent.com/jadestern/dsh-plugins/main/index.json
 - [Command Palette](https://github.com/jadestern/dsh-command-palette) — Ctrl+K로 세션, 설정 페이지, 빠른 액션을 즉시 전환합니다.
 - [Turn Bookmarks](https://github.com/jadestern/dsh-turn-bookmarks) — 대화의 특정 턴을 북마크하고 다시 찾아갑니다.
 - [Rosé Pine Moon 테마](https://github.com/jadestern/dsh-theme-rose-pine-moon) — DSH Web GUI용 Rosé Pine Moon 컬러 팔레트입니다.
+- [웹 재시작](https://github.com/jadestern/dsh-web-restart) — 대화 헤더에서 DSH 웹 서비스를 재시작합니다. 5초 안에 다시 누르면 취소됩니다.
 
 설치 전에 각 플러그인의 코드를 확인하세요. 각 버전의 설치 대상은 전체 Git 커밋 해시로 고정합니다. 인덱스 주소는 `main` 브랜치를 가리키므로 같은 주소에서 새 버전을 확인할 수 있습니다.
 

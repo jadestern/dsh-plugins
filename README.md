@@ -20,6 +20,7 @@ Adding the index does not install any plugins.
 - [Command Palette](https://github.com/jadestern/dsh-command-palette) — Ctrl+K quick-switch palette for sessions, pages, and actions.
 - [Turn Bookmarks](https://github.com/jadestern/dsh-turn-bookmarks) — save and revisit individual turns in a conversation.
 - [Rosé Pine Moon Theme](https://github.com/jadestern/dsh-theme-rose-pine-moon) — Rosé Pine Moon color palette for the DSH Web GUI.
+- [Web restart](https://github.com/jadestern/dsh-web-restart) — restart the DSH web service from the conversation header, with a 5 second cancel window.
 
 Review each plugin before installation. Git versions are pinned to full commits. The index URL tracks main so readers can discover newer versions.
 

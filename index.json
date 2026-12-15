@@ -193,6 +193,15 @@
       "name": "dsh-web-restart",
       "versions": [
         {
+          "version": "0.1.2",
+          "publishTimestamp": 1797319878,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/jadestern/dsh-web-restart.git",
+            "commit": "354e4f56cd4c440b8d5e957b6e4a6bcc67880c76"
+          }
+        },
+        {
           "version": "0.1.1",
           "publishTimestamp": 1797319134,
           "source": {
@@ -213,9 +222,9 @@
       ],
       "title": "Web restart",
       "description": {
-        "en": "Puts a restart button immediately to the right of the conversation view More control. Click it to restart the DSH web service after 5 seconds; click again to cancel. The wait runs in a separate systemd user unit, so it still fires if this process stops. It restarts dsh-web only, not the machine. The agent cannot press it. Change delaySeconds (1–300) or command in the plugin config. Requires systemd --user.",
-        "ko": "대화 보기 더보기 바로 오른쪽에 재시작 버튼을 둡니다. 누르면 5초 뒤 DSH 웹 서비스가 재시작되고, 다시 누르면 취소됩니다. 대기는 별도 systemd 사용자 유닛에서 돌아가서 이 프로세스가 멈춰도 예약이 유지됩니다. 컴퓨터가 아니라 dsh-web만 재시작하며, 에이전트는 이 버튼을 누를 수 없습니다. 플러그인 설정의 delaySeconds(1–300)와 command로 바꿀 수 있습니다. systemd --user가 필요합니다.",
-        "zh": "把重启按钮放在会话视图“更多”按钮的右侧。点击后 5 秒重启 DSH 网页服务，再点一次取消。等待在独立的 systemd 用户单元里进行，本进程退出后仍会执行。只重启 dsh-web，不会重启整台机器。代理无法按下此按钮。可在插件配置里修改 delaySeconds（1–300）和 command。需要 systemd --user。"
+        "en": "Puts a restart button at the right end of the sidebar More row, and shrinks that row to its label. Click it to restart the DSH web service after 5 seconds; click again to cancel. The wait runs in a separate systemd user unit, so it still fires if this process stops. It restarts dsh-web only, not the machine. The agent cannot press it. Change delaySeconds (1–300) or command in the plugin config. Requires systemd --user.",
+        "ko": "사이드바 더보기 줄의 오른쪽 끝에 재시작 버튼을 두고, 더보기는 글자 너비만큼만 차지하게 합니다. 누르면 5초 뒤 DSH 웹 서비스가 재시작되고, 다시 누르면 취소됩니다. 대기는 별도 systemd 사용자 유닛에서 돌아가서 이 프로세스가 멈춰도 예약이 유지됩니다. 컴퓨터가 아니라 dsh-web만 재시작하며, 에이전트는 이 버튼을 누를 수 없습니다. 플러그인 설정의 delaySeconds(1–300)와 command로 바꿀 수 있습니다. systemd --user가 필요합니다.",
+        "zh": "把重启按钮放在侧栏“更多”一行的右端，并让该行只占标签宽度。点击后 5 秒重启 DSH 网页服务，再点一次取消。等待在独立的 systemd 用户单元里进行，本进程退出后仍会执行。只重启 dsh-web，不会重启整台机器。代理无法按下此按钮。可在插件配置里修改 delaySeconds（1–300）和 command。需要 systemd --user。"
       },
       "author": "jadestern",
       "homepage": "https://github.com/jadestern/dsh-web-restart",
@@ -227,7 +236,7 @@
         "keywords": [
           "restart",
           "web",
-          "header",
+          "sidebar",
           "systemd"
         ]
       },
